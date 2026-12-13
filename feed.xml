@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Previously in Oracle Cloud</title>
+    <link>https://cterpening.github.io/previously-in-oracle-cloud/</link>
+    <atom:link href="https://cterpening.github.io/previously-in-oracle-cloud/feed.xml" rel="self" type="application/rss+xml" />
+    <description>An independent short briefing. Oracle Cloud Infrastructure releases and service changes, and what operators should check next. Narration is AI-generated.</description>
+    <language>en-us</language>
+    <itunes:author>Previously in Oracle Cloud</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in Oracle Cloud</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cterpening.github.io/previously-in-oracle-cloud/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>OCI adds explicit network denies and database audit controls</title>
+      <link>https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-10/</link>
+      <description>December 10, 2026 coverage: OCI adds explicit network denies and database audit controls. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-10/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-10/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:09:37 +0000</pubDate>
+      <itunes:duration>00:02:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-oracle-cloud/previously-in-oracle-cloud-2026-12-10.mp3?v=c7eb5d9f5a9c" length="1555724" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>PostgreSQL read replicas can scale automatically</title>
+      <link>https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-09/</link>
+      <description>December 9, 2026 coverage: Oracle adds threshold and schedule policies for PostgreSQL read replicas. A revised Console AI notice lists 40 commercial regions. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-09/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-09/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:47:33 +0000</pubDate>
+      <itunes:duration>00:01:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-oracle-cloud/previously-in-oracle-cloud-2026-12-09.mp3?v=3792c3b0c99c" length="1393879" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Console AI expands and GoldenGate gets downloadable clients</title>
+      <link>https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-08/</link>
+      <description>December 8, 2026 coverage: Oracle expands Console AI to 29 commercial regions and publishes a client-only GoldenGate package for Oracle Linux. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-08/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-08/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:41:59 +0000</pubDate>
+      <itunes:duration>00:01:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-oracle-cloud/previously-in-oracle-cloud-2026-12-08.mp3?v=8a80735478d2" length="1212399" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Oracle AI Database updates on AWS and Google Cloud</title>
+      <link>https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-04/</link>
+      <description>December 4, 2026 coverage: Autonomous AI Database Serverless gains new placement options on AWS, while Oracle documents more management and storage options on Google Cloud. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-04/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-04/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:41:59 +0000</pubDate>
+      <itunes:duration>00:02:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-oracle-cloud/previously-in-oracle-cloud-2026-12-04.mp3" length="1532451" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>AI text watermarks, IPv6 networking, and Stack Monitoring</title>
+      <link>https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-02/</link>
+      <description>December 2, 2026 coverage: Oracle starts watermarking text from selected AI models, with region-dependent coverage. Plus: recent IPv6 changes and a Stack Monitoring deadline. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-02/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-02/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:41:59 +0000</pubDate>
+      <itunes:duration>00:02:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-oracle-cloud/previously-in-oracle-cloud-2026-12-02.mp3" length="1662099" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Find Oracle databases in the Azure portal</title>
+      <link>https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-01/</link>
+      <description>December 1, 2026 coverage: Azure can now discover read-only container and pluggable database resources for Oracle Exadata on Dedicated Infrastructure. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-01/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-01/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:41:59 +0000</pubDate>
+      <itunes:duration>00:01:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-oracle-cloud/previously-in-oracle-cloud-2026-12-01.mp3" length="973530" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
