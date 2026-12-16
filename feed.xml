@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>Oracle publishes its December security update</title>
+  <link>https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-15/</link>
+  <description>&lt;p&gt;Oracle’s final December advisory lists a patch for Autonomous Database Serverless. Check applicability and managed maintenance rather than assuming you need to patch the service yourself.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-15/"&gt;https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-15/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Oracle: December Critical Security Patch Update - &lt;a href="https://www.oracle.com/security-alerts/cspudec2026.html"&gt;https://www.oracle.com/security-alerts/cspudec2026.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-15/</guid>
+  <pubDate>Wed, 16 Dec 2026 08:06:02 +0000</pubDate>
+  <itunes:duration>00:01:13</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-oracle-cloud/previously-in-oracle-cloud-2026-12-15.mp3" length="880277" type="audio/mpeg" />
+</item>
+    <item>
   <title>Oracle opens a broader cloud credits commitment by nomination</title>
   <link>https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-14/</link>
   <description>&lt;p&gt;Eligible customers can ask Oracle about a single commitment for specified infrastructure, applications, consulting, and industry cloud services.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-14/"&gt;https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-14/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Oracle: Universal Credits for eligible cloud services - &lt;a href="https://docs.oracle.com/en-us/iaas/releasenotes/billing/oracle-cloud-universal-credits-for-eligible-oracle-cloud-services.htm"&gt;https://docs.oracle.com/en-us/iaas/releasenotes/billing/oracle-cloud-universal-credits-for-eligible-oracle-cloud-services.htm&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
