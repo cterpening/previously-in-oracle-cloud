@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>OCI administrators can clear a user email suppression</title>
+  <link>https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-16/</link>
+  <description>&lt;p&gt;Identity domain administrators can now remove a user’s email suppression in the OCI Console. Check the underlying delivery problem before clearing the entry.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-16/"&gt;https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-16/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Oracle: Remove identity domain email suppressions from the Console - &lt;a href="https://docs.oracle.com/en-us/iaas/releasenotes/identity/identity-remove-email-suppressions-console.htm"&gt;https://docs.oracle.com/en-us/iaas/releasenotes/identity/identity-remove-email-suppressions-console.htm&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-16/</guid>
+  <pubDate>Thu, 17 Dec 2026 21:24:03 +0000</pubDate>
+  <itunes:duration>00:01:11</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-oracle-cloud/previously-in-oracle-cloud-2026-12-16.mp3" length="847057" type="audio/mpeg" />
+</item>
+    <item>
   <title>Oracle publishes its December security update</title>
   <link>https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-15/</link>
   <description>&lt;p&gt;Oracle’s final December advisory lists a patch for Autonomous Database Serverless. Check applicability and managed maintenance rather than assuming you need to patch the service yourself.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-15/"&gt;https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-15/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Oracle: December Critical Security Patch Update - &lt;a href="https://www.oracle.com/security-alerts/cspudec2026.html"&gt;https://www.oracle.com/security-alerts/cspudec2026.html&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
