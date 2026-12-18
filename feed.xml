@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>HeatWave can export MySQL logs from systems with read replicas</title>
+  <link>https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-17/</link>
+  <description>&lt;p&gt;OCI removed a limitation on exporting MySQL logs to OCI Log Analytics from HeatWave systems with read replicas.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-17/"&gt;https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-17/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Oracle: HeatWave log export with read replicas - &lt;a href="https://docs.oracle.com/en-us/iaas/releasenotes/mysql-database/heatwave-logs-oci-loganalytics-read-replica.htm"&gt;https://docs.oracle.com/en-us/iaas/releasenotes/mysql-database/heatwave-logs-oci-loganalytics-read-replica.htm&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-oracle-cloud/episodes/2026-12-17/</guid>
+  <pubDate>Fri, 18 Dec 2026 08:05:23 +0000</pubDate>
+  <itunes:duration>00:01:17</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-oracle-cloud/previously-in-oracle-cloud-2026-12-17.mp3" length="924492" type="audio/mpeg" />
+</item>
+    <item>
   <title>OCI administrators can clear a user email suppression</title>
   <link>https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-16/</link>
   <description>&lt;p&gt;Identity domain administrators can now remove a user’s email suppression in the OCI Console. Check the underlying delivery problem before clearing the entry.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-16/"&gt;https://oracle-cloud.previouslyinpodcasts.com/episodes/2026-12-16/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Oracle: Remove identity domain email suppressions from the Console - &lt;a href="https://docs.oracle.com/en-us/iaas/releasenotes/identity/identity-remove-email-suppressions-console.htm"&gt;https://docs.oracle.com/en-us/iaas/releasenotes/identity/identity-remove-email-suppressions-console.htm&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
